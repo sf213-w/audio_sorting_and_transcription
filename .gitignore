@@ -1,0 +1,10 @@
+
+# Ignore the virtual environment folder
+venv/
+
+# Private files.
+ALL_BOOM_AUDIO_UNSORTED_yay/
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
